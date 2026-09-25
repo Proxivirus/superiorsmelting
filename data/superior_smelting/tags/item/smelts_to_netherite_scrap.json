@@ -8,6 +8,8 @@
     "minecraft:netherite_leggings",
     "minecraft:netherite_pickaxe",
     "minecraft:netherite_shovel",
-    "minecraft:netherite_sword"
+    "minecraft:netherite_sword",
+	"minecraft:netherite_spear",
+	"minecraft:netherite_nautilus_armor"
   ]
 }

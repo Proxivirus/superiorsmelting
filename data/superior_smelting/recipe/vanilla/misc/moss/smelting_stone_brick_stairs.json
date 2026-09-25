@@ -1,9 +1,7 @@
 {
   "type": "minecraft:smelting",
-  "category": "building",
-  "ingredient": {
-    "item": "minecraft:mossy_stone_brick_stairs"
-  },
+  "category": "blocks",
+  "ingredient": "minecraft:mossy_stone_brick_stairs",
   "result": {
     "id": "minecraft:stone_brick_stairs"
   },

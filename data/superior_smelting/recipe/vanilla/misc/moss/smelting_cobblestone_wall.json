@@ -1,9 +1,7 @@
 {
   "type": "minecraft:smelting",
-  "category": "building",
-  "ingredient": {
-    "item": "minecraft:mossy_cobblestone_wall"
-  },
+  "category": "blocks",
+  "ingredient": "minecraft:mossy_cobblestone_wall",
   "result": {
     "id": "minecraft:cobblestone_wall"
   },

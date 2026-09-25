@@ -1,9 +1,7 @@
 {
   "type": "minecraft:smelting",
   "category": "misc",
-  "ingredient": {
-    "tag": "superior_smelting:smelts_to_gold_ingot"
-  },
+  "ingredient": "#superior_smelting:smelts_to_gold_ingot",
   "result": {
     "id": "minecraft:gold_ingot"
   },

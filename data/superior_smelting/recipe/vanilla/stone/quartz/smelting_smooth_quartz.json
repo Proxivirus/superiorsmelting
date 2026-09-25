@@ -1,16 +1,10 @@
 {
   "type": "minecraft:smelting",
-  "category": "building",
+  "category": "blocks",
   "ingredient": [
-    {
-      "item": "minecraft:chiseled_quartz_block"
-    },
-    {
-      "item": "minecraft:quartz_bricks"
-    },
-    {
-      "item": "minecraft:quartz_pillar"
-    }
+    "minecraft:chiseled_quartz_block",
+    "minecraft:quartz_bricks",
+    "minecraft:quartz_pillar"
   ],
   "result": {
     "id": "minecraft:smooth_quartz"

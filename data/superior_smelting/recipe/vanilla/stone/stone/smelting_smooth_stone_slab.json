@@ -1,13 +1,9 @@
 {
   "type": "minecraft:smelting",
-  "category": "building",
+  "category": "blocks",
   "ingredient": [
-    {
-      "item": "minecraft:stone_slab"
-    },
-    {
-      "item": "minecraft:stone_brick_slab"
-    }
+    "minecraft:stone_slab",
+    "minecraft:stone_brick_slab"
   ],
   "result": {
     "id": "minecraft:smooth_stone_slab"
